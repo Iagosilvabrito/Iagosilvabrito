@@ -7,7 +7,7 @@ Desenvolvedor Full Stack com foco em **Java + Spring Boot** no backend e **React
   <a href="https://www.linkedin.com/in/iagosilvabrito/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:iago.silvabrito1@outlook.com">
+  <a href="mailto:iago.silvabrito1@gmail.com">
     <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" />
   </a>
 </p>
